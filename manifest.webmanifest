@@ -1,0 +1,9 @@
+{
+  "name": "Hotel Astoria",
+  "short_name": "Astoria",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#163155",
+  "lang": "de"
+}

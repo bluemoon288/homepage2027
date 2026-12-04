@@ -13,25 +13,89 @@
     name="color-scheme"
     content="light">
 
+<meta
+    http-equiv="X-UA-Compatible"
+    content="IE=edge">
+
 <title>
 Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
 </title>
 
 <meta
     name="description"
-    content="Familiengeführtes Hotel Astoria in Bergrheinfeld bei Schweinfurt. Komfortable Zimmer, Frühstück, kostenfreie Parkplätze und ideale Lage für Geschäftsreisende, Radfahrer und Urlauber.">
+    content="Familiengeführtes Hotel Astoria in Bergrheinfeld bei Schweinfurt. Komfortable Zimmer, Frühstück, kostenfreie Parkplätze, Business-Hotel, Fahrradhotel und ideale Lage nahe der A70.">
 
 <meta
     name="keywords"
-    content="Hotel Schweinfurt, Hotel Bergrheinfeld, Business Hotel Schweinfurt, Hotel A70, Hotel Astoria">
+    content="Hotel Schweinfurt, Hotel Bergrheinfeld, Hotel Astoria, Business Hotel Schweinfurt, Hotel A70, Fahrradhotel Mainradweg, Unterkunft Schweinfurt">
+
+<meta
+    name="author"
+    content="Hotel Astoria">
+
+<meta
+    name="publisher"
+    content="Hotel Astoria">
 
 <meta
     name="robots"
-    content="index,follow">
+    content="index,follow,max-image-preview:large">
+
+<meta
+    name="theme-color"
+    content="#163155">
+
+<meta
+    name="format-detection"
+    content="telephone=yes">
+
+<!-- Local SEO -->
+
+<meta
+    name="geo.region"
+    content="DE-BY">
+
+<meta
+    name="geo.placename"
+    content="Bergrheinfeld">
+
+<meta
+    name="geo.position"
+    content="50.002;10.183">
+
+<meta
+    name="ICBM"
+    content="50.002,10.183">
 
 <link
     rel="canonical"
     href="https://www.hotelastoria.com/">
+
+<!-- Alternate -->
+
+<link
+    rel="alternate"
+    hreflang="de-DE"
+    href="https://www.hotelastoria.com/">
+
+<link
+    rel="alternate"
+    hreflang="x-default"
+    href="https://www.hotelastoria.com/">
+
+<!-- Icons -->
+
+<link
+    rel="icon"
+    href="/favicon.ico">
+
+<link
+    rel="apple-touch-icon"
+    href="/apple-touch-icon.png">
+
+<link
+    rel="manifest"
+    href="/manifest.webmanifest">
 
 <!-- Open Graph -->
 
@@ -40,12 +104,16 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     content="website">
 
 <meta
+    property="og:site_name"
+    content="Hotel Astoria">
+
+<meta
     property="og:title"
     content="Hotel Astoria Bergrheinfeld">
 
 <meta
     property="og:description"
-    content="Familiengeführtes Hotel bei Schweinfurt mit kostenfreien Parkplätzen und komfortablen Zimmern.">
+    content="Familiengeführtes Hotel nahe Schweinfurt mit Frühstück, kostenfreien Parkplätzen und komfortablen Zimmern.">
 
 <meta
     property="og:url"
@@ -56,14 +124,38 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     content="https://www.hotelastoria.com/assets/img/hero/hotel-astoria.webp">
 
 <meta
+    property="og:image:width"
+    content="1200">
+
+<meta
+    property="og:image:height"
+    content="630">
+
+<meta
+    property="og:image:alt"
+    content="Außenansicht Hotel Astoria Bergrheinfeld">
+
+<meta
     property="og:locale"
     content="de_DE">
 
-<!-- Twitter -->
+<!-- Twitter / X -->
 
 <meta
     name="twitter:card"
     content="summary_large_image">
+
+<meta
+    name="twitter:title"
+    content="Hotel Astoria Bergrheinfeld">
+
+<meta
+    name="twitter:description"
+    content="Familiengeführtes Hotel bei Schweinfurt.">
+
+<meta
+    name="twitter:image"
+    content="https://www.hotelastoria.com/assets/img/hero/hotel-astoria.webp">
 
 <!-- Fonts -->
 
@@ -90,30 +182,80 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     rel="stylesheet"
     href="assets/css/components.css">
 
-<!-- Schema.org Hotel -->
+<!-- Hotel + LocalBusiness Schema -->
 
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"Hotel",
+  "@graph":[
+
+    {
+      "@type":"Hotel",
+      "@id":"https://www.hotelastoria.com/#hotel",
+
+      "name":"Hotel Astoria",
+
+      "url":"https://www.hotelastoria.com",
+
+      "telephone":"+49 9721 97010",
+
+      "address":{
+        "@type":"PostalAddress",
+
+        "streetAddress":"Schweinfurter Straße 117",
+
+        "postalCode":"97493",
+
+        "addressLocality":"Bergrheinfeld",
+
+        "addressRegion":"Bayern",
+
+        "addressCountry":"DE"
+      }
+    },
+
+    {
+      "@type":"LodgingBusiness",
+      "@id":"https://www.hotelastoria.com/#lodging",
+      "name":"Hotel Astoria"
+    },
+
+    {
+      "@type":"LocalBusiness",
+      "@id":"https://www.hotelastoria.com/#localbusiness",
+      "name":"Hotel Astoria"
+    }
+  ]
+}
+</script>
+
+<!-- Breadcrumb Schema -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {
+      "@type":"ListItem",
+      "position":1,
+      "name":"Hotel Astoria",
+      "item":"https://www.hotelastoria.com/"
+    }
+  ]
+}
+</script>
+
+<!-- Website Schema -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
 
   "name":"Hotel Astoria",
 
-  "url":"https://www.hotelastoria.com",
-
-  "telephone":"+49 9721 97010",
-
-  "address":{
-    "@type":"PostalAddress",
-
-    "streetAddress":"Schweinfurter Straße 117",
-
-    "postalCode":"97493",
-
-    "addressLocality":"Bergrheinfeld",
-
-    "addressCountry":"DE"
-  }
+  "url":"https://www.hotelastoria.com"
 }
 </script>
 
@@ -234,14 +376,14 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
 
         <h1>
 
-            Hotel Astoria
+            Hotel Astoria in Bergrheinfeld bei Schweinfurt
 
         </h1>
 
         <p>
 
-            Familiengeführt seit 1968 in
-            Bergrheinfeld bei Schweinfurt.
+            Familiengeführtes Hotel seit 1968 nahe Schweinfurt,
+            ideal für Geschäftsreisende, Radfahrer und Urlauber.
 
         </p>
 
@@ -277,6 +419,42 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     </div>
 
 </section>
+<!-- =====================================================
+     Business, Radfahrer, Umgebung Navigation
+===================================================== -->
+
+<nav
+    aria-label="Themen">
+
+<ul>
+
+<li>
+<a href="business-hotel-schweinfurt.html">
+Business Hotel Schweinfurt
+</a>
+</li>
+
+<li>
+<a href="fahrradhotel-mainradweg.html">
+Fahrradhotel Mainradweg
+</a>
+</li>
+
+<li>
+<a href="hotel-a70.html">
+Hotel A70
+</a>
+</li>
+
+<li>
+<a href="umgebung-schweinfurt.html">
+Umgebung Schweinfurt
+</a>
+</li>
+
+</ul>
+
+</nav>
 
 <main id="main-content">
     <!-- =====================================================
