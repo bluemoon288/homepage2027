@@ -30,12 +30,6 @@
 
 .logo {
 
-    display: inline-flex;
-
-    align-items: center;
-
-    padding: 10px;
-
     font-size: 1.5rem;
 
     font-weight: 700;
@@ -45,7 +39,7 @@
 
 .logo img {
     width: auto;
-    height: 45px;
+    height: 56px;
 }
 
 .nav-menu {
