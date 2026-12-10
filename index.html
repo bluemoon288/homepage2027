@@ -16,10 +16,7 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
 </title>
 <meta
     name="description"
-    content="Familiengeführtes Hotel Astoria in Bergrheinfeld bei Schweinfurt. Komfortable Zimmer, Frühstück, kostenfreie Parkplätze, Business-Hotel, Fahrradhotel und ideale Lage nahe der A70.">
-<meta
-    name="keywords"
-    content="Hotel Schweinfurt, Hotel Bergrheinfeld, Hotel Astoria, Business Hotel Schweinfurt, Hotel A70, Fahrradhotel Mainradweg, Unterkunft Schweinfurt">
+    content="Hotel Astoria in Bergrheinfeld bei Schweinfurt: 20 Zimmer, Frühstücksbuffet, kostenfreies WLAN und Parkplätze. Golfplätze, Mainradweg und Veranstaltungen in Unterfranken entdecken.">
 <meta
     name="author"
     content="Hotel Astoria">
@@ -62,12 +59,6 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     href="https://www.hotelastoria.com/">
 <!-- Icons -->
 <link
-    rel="icon"
-    href="/favicon.ico">
-<link
-    rel="apple-touch-icon"
-    href="/apple-touch-icon.png">
-<link
     rel="manifest"
     href="/manifest.webmanifest">
 <!-- Open Graph -->
@@ -82,7 +73,7 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     content="Hotel Astoria Bergrheinfeld">
 <meta
     property="og:description"
-    content="Familiengeführtes Hotel nahe Schweinfurt mit Frühstück, kostenfreien Parkplätzen und komfortablen Zimmern.">
+    content="Hotel Astoria in Bergrheinfeld bei Schweinfurt mit 20 Zimmern, Frühstück, WLAN, Parkplätzen, Golfplätzen und Veranstaltungen in Unterfranken.">
 <meta
     property="og:url"
     content="https://www.hotelastoria.com/">
@@ -132,7 +123,7 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
 <link
     rel="stylesheet"
     href="assets/css/components.css">
-<!-- Hotel + LocalBusiness Schema -->
+<!-- Strukturierte Daten -->
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -140,9 +131,24 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     {
       "@type":"Hotel",
       "@id":"https://www.hotelastoria.com/#hotel",
-      "name":"Hotel Astoria",
+      "name":"Hotel Astoria Bergrheinfeld",
       "url":"https://www.hotelastoria.com",
       "telephone":"+49 9721 97010",
+      "email":"info@hotelastoria.com",
+      "numberOfRooms":20,
+      "checkinTime":"15:00",
+      "checkoutTime":"11:00",
+      "image":"https://www.hotelastoria.com/assets/img/hero/hotel-astoria.webp",
+      "geo":{
+        "@type":"GeoCoordinates",
+        "latitude":50.002,
+        "longitude":10.183
+      },
+      "amenityFeature":[
+        {"@type":"LocationFeatureSpecification","name":"Kostenloses WLAN","value":true},
+        {"@type":"LocationFeatureSpecification","name":"Frühstücksbuffet","value":true},
+        {"@type":"LocationFeatureSpecification","name":"Kostenlose Parkplätze","value":true}
+      ],
       "address":{
         "@type":"PostalAddress",
         "streetAddress":"Schweinfurter Straße 117",
@@ -152,41 +158,34 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
         "addressCountry":"DE"
       }
     },
- 
     {
-      "@type":"LodgingBusiness",
-      "@id":"https://www.hotelastoria.com/#lodging",
-      "name":"Hotel Astoria"
-    },
-
-    {
-      "@type":"LocalBusiness",
-      "@id":"https://www.hotelastoria.com/#localbusiness",
-      "name":"Hotel Astoria"
-    }
-  ]
-}
-</script>
-<!-- Breadcrumb Schema -->
-<script type="application/ld+json">
-  "@context":"https://schema.org",
-  "@type":"BreadcrumbList",
-  "itemListElement":[
-    {
-      "@type":"ListItem",
-      "position":1,
+      "@type":"WebSite",
+      "@id":"https://www.hotelastoria.com/#website",
       "name":"Hotel Astoria",
-      "item":"https://www.hotelastoria.com/"
+      "url":"https://www.hotelastoria.com",
+      "inLanguage":"de-DE"
+    },
+    {
+      "@type":"WebPage",
+      "@id":"https://www.hotelastoria.com/#webpage",
+      "url":"https://www.hotelastoria.com/",
+      "name":"Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt",
+      "inLanguage":"de-DE",
+      "isPartOf":{"@id":"https://www.hotelastoria.com/#website"},
+      "about":{"@id":"https://www.hotelastoria.com/#hotel"},
+      "breadcrumb":{"@id":"https://www.hotelastoria.com/#breadcrumb"}
+    },
+    {
+      "@type":"BreadcrumbList",
+      "@id":"https://www.hotelastoria.com/#breadcrumb",
+      "itemListElement":[{
+        "@type":"ListItem",
+        "position":1,
+        "name":"Hotel Astoria",
+        "item":"https://www.hotelastoria.com/"
+      }]
     }
   ]
-}
-</script>
-<!-- Website Schema -->
-<script type="application/ld+json">
-  "@context":"https://schema.org",
-  "@type":"WebSite",
-  "name":"Hotel Astoria",
-  "url":"https://www.hotelastoria.com"
 }
 </script>
 
@@ -214,59 +213,63 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
             aria-controls="main-navigation">
             ☰
         </button>
+        <nav aria-label="Hauptnavigation">
         <ul
             id="main-navigation"
             class="nav-menu">
             <li>
                 <a
-                    href="zimmer.html"
+                    href="index.html#zimmer"
                     class="nav-link">
                     Zimmer
                 </a>
             </li>
             <li>
                 <a
-                    href="fruehstueck.html"
+                    href="index.html#fruehstueck"
                     class="nav-link">
                     Frühstück
                 </a>
             </li>
             <li>
                 <a
-                    href="business-hotel-schweinfurt.html"
+                    href="index.html#business"
                     class="nav-link">
                     Business
                 </a>
             </li>
             <li>
                 <a
-                    href="fahrradhotel-mainradweg.html"
+                    href="index.html#rad"
                     class="nav-link">
                     Radfahrer
                 </a>
             </li>
             <li>
                 <a
-                    href="faq.html"
+                    href="golfurlaub-franken.html"
                     class="nav-link">
-                    FAQ
+                    Golf
                 </a>
             </li>
             <li>
                 <a
-                    href="kontakt.html"
+                    href="veranstaltungen.html"
                     class="nav-link">
-                    Kontakt
+                    Veranstaltungen
                 </a>
             </li>
             <li>
                 <a
-                    href="buchen.html"
+                    href="https://neo.cultbooking.com/CPC/iframe.php?agentcode=6843954&amp;hotelcode=131562&amp;lang=de"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     class="btn btn-booking">
                     Direkt buchen
                 </a>
             </li>
         </ul>
+        </nav>
     </div>
 </header>
 <aside
@@ -274,17 +277,18 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
     aria-label="Projekt-Hinweis">
     <div class="container">
         <p>
-            <strong>Projekt-Hinweis:</strong>
-            Diese Website ist ein Projekt und enthält keine realen Daten.
-            Alle Angaben dienen ausschließlich der Demonstration.
+            <strong>Projektentwurf:</strong>
+            Die Angaben stammen aus den bereitgestellten Vorlagenseiten.
+            Bitte vor einer Veröffentlichung prüfen und aktualisieren.
         </p>
     </div>
 </aside>
+<main id="main-content">
 <section
     class="hero"
     style="
     background-image:
-    url('assets/img/hero/bg_1.jpg');
+    url('assets/img/hero/hotel-astoria.webp');
     ">
     <div
         class="container hero-content">
@@ -292,8 +296,9 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
             Hotel Astoria in Bergrheinfeld bei Schweinfurt
         </h1>
         <p>
-            Familiengeführtes Hotel seit 1968 nahe Schweinfurt,
-            ideal für Geschäftsreisende, Radfahrer und Urlauber.
+            Die Familie Weide führt das Hotel seit 1968, heute in dritter
+            Generation. Das Haus nahe Schweinfurt eignet sich für
+            Geschäftsreisende, Radfahrer und Urlauber.
         </p>
         <p>
             Komfortable Zimmer,
@@ -303,12 +308,14 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
         <div
             class="hero-actions">
             <a
-                href="zimmer.html"
+                href="index.html#zimmer"
                 class="btn btn-primary">
                 Zimmer ansehen
             </a>
             <a
-                href="buchen.html"
+                href="https://neo.cultbooking.com/CPC/iframe.php?agentcode=6843954&amp;hotelcode=131562&amp;lang=de"
+                target="_blank"
+                rel="noopener noreferrer"
                 class="btn btn-booking">
                 Direkt buchen
             </a>
@@ -320,37 +327,46 @@ Hotel Astoria Bergrheinfeld | Hotel bei Schweinfurt
 ===================================================== -->
 <nav
     class="topic-nav"
-    aria-label="Themen">
-<div class="container">
-<ul>
+        aria-label="Themen">
+        <div class="container">
+        <ul>
 <li>
-<a href="business-hotel-schweinfurt.html">
+    <a href="index.html#business">
 Business Hotel Schweinfurt
 </a>
 </li>
 <li>
-<a href="fahrradhotel-mainradweg.html">
+    <a href="index.html#rad">
 Fahrradhotel Mainradweg
 </a>
 </li>
 <li>
-<a href="hotel-a70.html">
+    <a href="index.html#region">
 Hotel A70
 </a>
 </li>
 <li>
-<a href="umgebung-schweinfurt.html">
+    <a href="index.html#region">
 Umgebung Schweinfurt
 </a>
 </li>
+    <li>
+    <a href="golfurlaub-franken.html">
+    Golfplätze in Unterfranken
+    </a>
+    </li>
+    <li>
+    <a href="veranstaltungen.html">
+    Veranstaltungen
+    </a>
+    </li>
 </ul>
 </div>
 </nav>
-<main id="main-content">
     <!-- =====================================================
      VORTEILE
 ===================================================== -->
-<section class="section">
+    <section class="section" id="vorteile">
     <div class="container">
         <h2>
             Ihre Vorteile im Hotel Astoria
@@ -359,6 +375,10 @@ Umgebung Schweinfurt
             Ob Geschäftsreise, Fahrradtour oder Urlaub in
             Unterfranken – wir bieten Ihnen einen
             angenehmen Aufenthalt mit persönlichem Service.
+        </p>
+        <p>
+            Laut Vorlagenseite verfügt das Hotel über 20 Zimmer.
+            Der Check-in ist ab 15:00 Uhr, der Check-out bis 11:00 Uhr möglich.
         </p>
         <div class="features">
             <article class="feature">
@@ -389,7 +409,7 @@ Umgebung Schweinfurt
                     und öffentlichen Bereichen.
                 </p>
             </article>
-            <article class="feature">
+            <article class="feature" id="fruehstueck">
                 <div
                     class="feature-icon"
                     aria-hidden="true">
@@ -424,7 +444,8 @@ Umgebung Schweinfurt
      ZIMMER
 ===================================================== -->
 <section
-    class="section section-light">
+    class="section section-light"
+    id="zimmer">
     <div class="container">
 
         <h2>
@@ -510,7 +531,7 @@ Umgebung Schweinfurt
             style="margin-top:2rem;">
 
             <a
-                href="zimmer.html"
+                href="index.html#zimmer"
                 class="btn btn-primary">
 
                 Alle Zimmer ansehen
@@ -527,7 +548,7 @@ Umgebung Schweinfurt
      BUSINESS
 ===================================================== -->
 
-<section class="section">
+<section class="section" id="business">
 
     <div class="container">
 
@@ -565,10 +586,10 @@ Umgebung Schweinfurt
                 <p>
 
                     <a
-                        href="business-hotel-schweinfurt.html"
+                        href="mailto:info@hotelastoria.com"
                         class="btn btn-primary">
 
-                        Mehr erfahren
+                        Business-Aufenthalt anfragen
 
                     </a>
 
@@ -596,7 +617,8 @@ Umgebung Schweinfurt
 ===================================================== -->
 
 <section
-    class="section section-light">
+    class="section section-light"
+    id="rad">
 
     <div class="container">
 
@@ -638,10 +660,10 @@ Umgebung Schweinfurt
                 <p>
 
                     <a
-                        href="fahrradhotel-mainradweg.html"
+                        href="mailto:info@hotelastoria.com"
                         class="btn btn-primary">
 
-                        Informationen für Radfahrer
+                        Radaufenthalt anfragen
 
                     </a>
 
@@ -659,7 +681,7 @@ Umgebung Schweinfurt
      UMGEBUNG
 ===================================================== -->
 
-<section class="section">
+<section class="section" id="region">
 
     <div class="container">
 
@@ -669,7 +691,9 @@ Umgebung Schweinfurt
 
         <p>
             Das Hotel Astoria liegt im Herzen Unterfrankens
-            und eignet sich hervorragend für Ausflüge.
+            und eignet sich als Ausgangspunkt für Ausflüge in die Region.
+            Die Vorlagenseite nennt außerdem die A70 als wichtige
+            Verkehrsanbindung in der Umgebung.
         </p>
 
         <div class="grid grid-3">
@@ -730,11 +754,43 @@ Umgebung Schweinfurt
     </div>
 
 </section>
+<section class="section section-light">
+    <div class="container">
+        <div class="grid grid-2">
+            <article>
+                <h2>Golfen in Unterfranken</h2>
+                <p>
+                    Rund um Bergrheinfeld liegen mehrere Golfplätze.
+                    Der Golf Club Schweinfurt in Löffelsterz ist laut
+                    Vorlagenseite in etwa 20 Minuten erreichbar.
+                </p>
+                <p>
+                    <a href="golfurlaub-franken.html" class="btn btn-primary">
+                        Golfplätze und Abschlagzeiten
+                    </a>
+                </p>
+            </article>
+            <article>
+                <h2>Veranstaltungen in der Region</h2>
+                <p>
+                    MainCityRun, MainCityTriathlon und der Schweinfurter
+                    Weihnachtsmarkt sind Anlässe, die einen Besuch in
+                    der Region ergänzen können. Termine bitte vorab prüfen.
+                </p>
+                <p>
+                    <a href="veranstaltungen.html" class="btn btn-primary">
+                        Veranstaltungstermine ansehen
+                    </a>
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
 <!-- =====================================================
      FAQ TEASER
 ===================================================== -->
 
-<section class="section section-light">
+<section class="section section-light" id="faq">
 
     <div class="container">
 
@@ -802,10 +858,10 @@ Umgebung Schweinfurt
         <p style="margin-top:2rem;">
 
             <a
-                href="faq.html"
+                href="mailto:info@hotelastoria.com"
                 class="btn btn-primary">
 
-                Zur FAQ
+                Fragen per E-Mail stellen
 
             </a>
 
@@ -836,7 +892,9 @@ Umgebung Schweinfurt
             </p>
 
             <a
-                href="buchen.html"
+                href="https://neo.cultbooking.com/CPC/iframe.php?agentcode=6843954&amp;hotelcode=131562&amp;lang=de"
+                target="_blank"
+                rel="noopener noreferrer"
                 class="btn btn-booking">
 
                 Direkt buchen
@@ -861,7 +919,7 @@ Umgebung Schweinfurt
 
         <div class="footer-grid">
 
-            <section>
+            <section id="kontakt">
 
                 <h3>
                     Hotel Astoria
@@ -885,25 +943,49 @@ Umgebung Schweinfurt
                 </h3>
 
                 <p>
-                    <a href="zimmer.html">
+                    <a href="index.html#zimmer">
                         Zimmer
                     </a>
                 </p>
 
                 <p>
-                    <a href="fruehstueck.html">
+                    <a href="index.html#fruehstueck">
                         Frühstück
                     </a>
                 </p>
 
                 <p>
-                    <a href="faq.html">
+                    <a href="index.html#business">
+                        Business
+                    </a>
+                </p>
+
+                <p>
+                    <a href="index.html#rad">
+                        Radfahren
+                    </a>
+                </p>
+
+                <p>
+                    <a href="golfurlaub-franken.html">
+                        Golf
+                    </a>
+                </p>
+
+                <p>
+                    <a href="veranstaltungen.html">
+                        Veranstaltungen
+                    </a>
+                </p>
+
+                <p>
+                    <a href="index.html#faq">
                         FAQ
                     </a>
                 </p>
 
                 <p>
-                    <a href="kontakt.html">
+                    <a href="index.html#kontakt">
                         Kontakt
                     </a>
                 </p>
@@ -917,19 +999,13 @@ Umgebung Schweinfurt
                 </h3>
 
                 <p>
-                    <a href="impressum.html">
-                        Impressum
-                    </a>
-                </p>
-
-                <p>
                     <a href="datenschutz.html">
                         Datenschutz
                     </a>
                 </p>
 
                 <p>
-                    <a href="barrierefreiheit.html">
+                    <a href="barierefreiheit.html">
                         Barrierefreiheit
                     </a>
                 </p>
@@ -1100,7 +1176,7 @@ Umgebung Schweinfurt
 ===================================================== -->
 
 <script
-    src="assets/js/main.js">
+    src="js/main.js">
 </script>
 
 </body>

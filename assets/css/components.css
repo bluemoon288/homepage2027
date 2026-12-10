@@ -53,6 +53,36 @@
     margin: 0;
 }
 
+.page-intro {
+    padding: 3rem 0;
+    background: var(--color-light);
+}
+
+.page-intro h1 {
+    margin-block: 1.5rem 1rem;
+}
+
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    list-style: none;
+}
+
+.breadcrumbs li + li::before {
+    content: "/";
+    margin-right: .5rem;
+}
+
+.course-meta,
+.event-date {
+    font-weight: 600;
+}
+
+.site-footer address {
+    font-style: normal;
+}
+
 .nav-menu {
 
     display: flex;
