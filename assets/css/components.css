@@ -37,6 +37,11 @@
     color: var(--color-primary);
 }
 
+.logo img {
+    width: auto;
+    height: 56px;
+}
+
 .nav-menu {
 
     display: flex;
@@ -115,6 +120,25 @@
     font-size: 1.25rem;
 
     margin-bottom: 2rem;
+}
+
+/* ===== TOPIC NAVIGATION ===== */
+
+.topic-nav {
+    padding-block: 1rem;
+}
+
+.topic-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .75rem 1.5rem;
+    list-style: none;
+}
+
+.topic-nav a {
+    display: inline-block;
+    padding: .5rem;
 }
 
 /* ===== CARD ===== */
