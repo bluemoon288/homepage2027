@@ -42,6 +42,17 @@
     height: 56px;
 }
 
+.project-notice {
+    padding: .75rem 0;
+    background: #fff3cd;
+    color: #332701;
+    text-align: center;
+}
+
+.project-notice p {
+    margin: 0;
+}
+
 .nav-menu {
 
     display: flex;
