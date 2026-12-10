@@ -76,9 +76,27 @@ document.addEventListener("DOMContentLoaded", () => {
         "keydown",
         (event) => {
 
-            if (event.key === "Escape") {
+            const expanded =
+                toggle.getAttribute(
+                    "aria-expanded"
+                ) === "true";
 
+            if (event.key === "Escape" && expanded) {
                 closeMenu();
             }
+
+        }
+    );
+
+    menu.addEventListener(
+        "click",
+        (event) => {
+            if (event.target instanceof Element && event.target.closest("a")) {
+                closeMenu();
+            }
+        }
+    );
+
+});
 
        
