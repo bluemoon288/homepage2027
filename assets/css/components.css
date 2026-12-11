@@ -333,6 +333,11 @@
     padding: 5rem 0;
 }
 
+.site-footer h2,
+.site-footer h3 {
+    color: #fff;
+}
+
 .footer-grid {
 
     display: grid;
@@ -345,7 +350,7 @@
 
 .site-footer a {
 
-    color: #ddd;
+    color: #fff;
 }
 
 .site-footer a:hover {
@@ -412,4 +417,10 @@
     color: #ffffff;
 
     text-decoration: underline;
+}
+
+.footer-copyright {
+    margin: 3rem 0 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,.2);
 }
