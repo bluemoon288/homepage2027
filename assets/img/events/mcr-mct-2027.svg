@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">MainCityRun und MainCityTriathlon 2027</title>
+  <desc id="desc">Sportwochenende am Schweinfurter Baggersee am 5. und 6. Juni 2027</desc>
+  <rect width="1200" height="600" fill="#163155"/>
+  <circle cx="1020" cy="85" r="220" fill="#c78c28" opacity=".18"/>
+  <path d="M0 470 C180 390 330 530 520 430 C700 335 900 500 1200 360 L1200 600 L0 600 Z" fill="#2f6f78"/>
+  <path d="M0 510 C260 430 460 560 680 470 C850 400 1040 470 1200 420 L1200 600 L0 600 Z" fill="#63aeb4" opacity=".75"/>
+  <g fill="#fff">
+    <text x="70" y="125" font-family="Georgia, serif" font-size="58" font-weight="700">MainCityRun</text>
+    <text x="72" y="196" font-family="Arial, sans-serif" font-size="32">&amp; MainCityTriathlon 2027</text>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#fff">
+    <rect x="70" y="260" rx="12" width="430" height="120" fill="#fff" opacity=".12"/>
+    <text x="100" y="305" font-size="24" font-weight="700">SAMSTAG, 5. JUNI</text>
+    <text x="100" y="350" font-size="40" font-weight="700">MainCityRun</text>
+    <rect x="530" y="260" rx="12" width="430" height="120" fill="#fff" opacity=".12"/>
+    <text x="560" y="305" font-size="24" font-weight="700">SONNTAG, 6. JUNI</text>
+    <text x="560" y="350" font-size="40" font-weight="700">MainCityTriathlon</text>
+  </g>
+  <text x="70" y="555" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#fff">SCHWEINFURTER BAGGERSEE</text>
+</svg>
