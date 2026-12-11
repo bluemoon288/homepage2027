@@ -162,6 +162,10 @@
     font-weight: 600;
 }
 
+.site-header .btn-booking {
+    white-space: nowrap;
+}
+
 .mobile-toggle {
 
     display: none;
